@@ -1,16 +1,25 @@
-# React + Vite
+# React Course – Tasks & Exercises
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains all the tasks, exercises, and practice projects completed as part of my **React course**.
 
-Currently, two official plugins are available:
+The purpose of this repository is to track my progress throughout the course and keep all the exercises and implementations organized in one place.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+#### Getting Started
 
-## React Compiler
+To run this project locally, switch to the corresponding branch first and install the required dependencies:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+git checkout feature/FurtherComponentsDecomposition
+npm install
+npm run dev
+```
+## 📚 Task 1 – Component Segregation
 
-## Expanding the ESLint configuration
+**Branch:** [feature/FurtherComponentsDecomposition](https://github.com/ManishNewa/ReactApp/tree/feature/FurtherComponentsDecomposition)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The first task focuses on understanding the importance of breaking a React application into **smaller, reusable components**.
+
+The UI looks as below:-
+<img width="1911" height="1865" alt="image" src="https://github.com/user-attachments/assets/89459dd3-4749-4d8a-b058-7a5dbbcfcb4f" />
+
+This task served as an introduction to the core concept of **component-based architecture in React**.
